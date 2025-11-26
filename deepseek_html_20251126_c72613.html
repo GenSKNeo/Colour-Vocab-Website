@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Vocabulary - Colors</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-top: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #34495e;
+            font-weight: 400;
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+        }
+        
+        .colors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .color-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .color-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+        
+        .color-title {
+            font-weight: normal;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        img {
+            height: 150px;
+            width: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .color-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .color-info {
+            text-align: center;
+            margin-top: 10px;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        #red {
+            color: #e74c3c;
+        }
+        
+        #blue {
+            color: #3498db;
+        }
+        
+        #orange {
+            color: #e67e22;
+        }
+        
+        #green {
+            color: #2ecc71;
+        }
+        
+        #yellow {
+            color: #f1c40f;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .colors-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Colors in Spanish</h1>
+            <h2>Learn the colors in Spanish with visual examples!</h2>
+        </header>
+        
+        <div class="colors-grid">
+            <div class="color-card">
+                <h2 class="color-title" id="red">Rojo</h2>
+                <img src="./images/red.png" alt="red color" />
+                <div class="color-info">Red is "rojo" in Spanish</div>
+            </div>
+            
+            <div class="color-card">
+                <h2 class="color-title" id="blue">Azul</h2>
+                <img src="./images/blue.png" alt="blue color" />
+                <div class="color-info">Blue is "azul" in Spanish</div>
+            </div>
+            
+            <div class="color-card">
+                <h2 class="color-title" id="orange">Anaranjado</h2>
+                <img src="./images/orange.png" alt="orange color" />
+                <div class="color-info">Orange is "anaranjado" in Spanish</div>
+            </div>
+            
+            <div class="color-card">
+                <h2 class="color-title" id="green">Verde</h2>
+                <img src="./images/green.png" alt="green color" />
+                <div class="color-info">Green is "verde" in Spanish</div>
+            </div>
+            
+            <div class="color-card">
+                <h2 class="color-title" id="yellow">Amarillo</h2>
+                <img src="./images/yellow.png" alt="yellow color" />
+                <div class="color-info">Yellow is "amarillo" in Spanish</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Practice these colors daily to improve your Spanish vocabulary!</p>
+        </div>
+    </div>
+</body>
+</html>
